@@ -1,7 +1,6 @@
-Welcome to the CLAYEngine wiki!
+# Welcome to the CLAYEngine wiki!
 
 CLAY stands for Cohesive Logistics And industrY simulation engine.
 
-In this wiki, you will find all UML models, rules and specification this engine follows.
+In this wiki, you will find the UML models, rules and specification for the CLAY Engine, often decided from the Twitch CLAY Engine series aired every Saturday and Sunday on https://www.twitch.tv/supertartiflette .
 
-If you fancy the latest UML model, please check the uml/ directory of this repo. All UML is made with UML Designer.
